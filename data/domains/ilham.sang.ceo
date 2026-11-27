@@ -1,0 +1,15 @@
+{
+  "domain": "sang.ceo",
+  "subdomain": "ilham",
+  "owner": "HamzBotzzzzz",
+  "records": {
+    "CNAME": "efb155e471771214.vercel-dns-017.com"
+  },
+  "extra": [
+    {
+      "type": "TXT",
+      "name": "_vercel",
+      "value": "vc-domain-verify=ilham.sang.ceo,c40086e657f6269f8c53"
+    }
+  ]
+}
